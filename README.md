@@ -1,3 +1,7 @@
+Nama    : Maftuh Rafly Ramadhan
+NPM     : 2371020088
+Kelas   : D
+
 # FinFlow — Aplikasi Keuangan Pribadi
 
 FinFlow adalah aplikasi manajemen keuangan pribadi berbasis **Laravel 10** dengan antarmuka web (Blade) dan REST API lengkap menggunakan **Laravel Sanctum**.
