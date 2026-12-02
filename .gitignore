@@ -1,0 +1,38 @@
+/.phpunit.cache
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.env.production
+.env.docker
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
+.env.*
+!.env.example
+!.env.docker.example
+
+# Local database backups and archives
+*.tar.gz
+tests.zip
+
+# Local database backups
+*.tar.gz
+*.sql
+*.zip
+
+# Postman local environments and globals
+postman/*Environment*.json
+postman/globals/
+.postman/
+

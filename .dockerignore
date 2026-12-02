@@ -1,0 +1,38 @@
+# VCS / IDE
+.git
+.github
+.idea
+.vscode
+.fleet
+
+# Dependencies and build output (rebuilt inside image)
+vendor
+node_modules
+public/build
+public/hot
+public/storage
+
+# Environment files (never bake secrets into image)
+.env
+.env.*
+!.env.example
+!.env.docker.example
+
+# Test and local artifacts
+.phpunit.cache
+.phpunit.result.cache
+tests.zip
+coverage
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# Docker files not needed in build context
+docker-compose.yml
+Dockerfile
+.dockerignore
+
+# Postman local workspace (not required at runtime image build)
+.postman
